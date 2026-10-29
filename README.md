@@ -1,82 +1,171 @@
-<h1 align="center"><b>Hi, I'm Oussama Mahdjour </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=700&height=100&lines=Welcome+to+my+GitHub+space!;PhD+Student+in+AI+%40+INSA+Strasbourg;AI+Researcher+%7C+Software+Engineer;Passionate+about+Explainable+AI+and+LLMs">
+<h1>Oussama Mahdjour</h1>
+
+<b>AI researcher and software engineer</b><br>
+<sub>Explainable AI for energy systems, LLM applications, data pipelines</sub>
+
+<p>
+  <img src="https://img.shields.io/badge/PhD_in_AI-INSA_Strasbourg-7C3AED?style=for-the-badge&labelColor=0d1117" alt="PhD in AI at INSA Strasbourg">
+  <img src="https://img.shields.io/badge/Research-Explainable_%26_Neuro--Symbolic_AI-0EA5E9?style=for-the-badge&labelColor=0d1117" alt="Research: explainable and neuro-symbolic AI">
+  <img src="https://img.shields.io/badge/Domain-Battery_Safety-10B981?style=for-the-badge&labelColor=0d1117" alt="Domain: battery safety">
 </p>
 
----
+<p>
+  <a href="https://linkedin.com/in/oussamamahdjour"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:dev.mahdjour.oussama@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/oussama-mahdjour?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
-## <picture><img src="./about_me.gif" width=50px></picture> **About Me**
+</div>
 
-- 🎓 **PhD Student in Artificial Intelligence** at **INSA Strasbourg**, focusing on **Explainable AI** and **Neuro-Symbolic Systems** in the field of **energy sustainability and battery safety**.  
-- 🎓 **Master’s in Computer Science (DataScale – Big Data)** from **Université Paris-Saclay**.  
-- 🎓 **State Engineer + Master’s in Information Systems Engineering & Management** from **École Nationale Polytechnique d’Oran (ENPO)**.  
-- 💼 Former **AI Research Intern** at **EDF R&D Lab**, working on **LLM-guided Knowledge Graph Generation** and **Neuro-Symbolic AI**.  
-- 💼 Former **Software & AI Engineer at OwlStack**, building scalable apps and AI-powered chatbots.  
-- 🌐 Passionate about **AI Research, Full-Stack Development, and Data Engineering**, with strong foundations in designing innovative solutions.  
-- 🛠️ Proficient in **Python, TypeScript, Java, SQL, and modern AI frameworks**.  
-- 📫 Reach me at **[dev.mahdjour.oussama@gmail.com](mailto:dev.mahdjour.oussama@gmail.com)**.  
+<br>
 
----
+<h2 align="center">What I'm good at</h2>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25"> **Tech Stack**
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Explainable AI</h3>
+      Anomaly detection you can audit, built on neural models plus symbolic reasoning for batteries and energy systems.
+    </td>
+    <td width="33%" valign="top">
+      <h3>LLM systems</h3>
+      RAG chatbots, and LLM pipelines that generate knowledge graphs and check them with logic.
+    </td>
+    <td width="33%" valign="top">
+      <h3>Data and full stack</h3>
+      Kafka and Spark pipelines, FastAPI backends, React and Next.js interfaces.
+    </td>
+  </tr>
+</table>
 
-### **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=white)
+<br>
 
-### **AI & Data Science**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/HuggingFace-FFBF00?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-FF9900?style=for-the-badge)
+<h2 align="center">Stack</h2>
 
-### **Backend Development**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/NodeJS-43853D?style=for-the-badge&logo=nodejs&logoColor=white)
+<p align="center">
+  <sub>LANGUAGES</sub><br>
+  <img src="https://img.shields.io/badge/Python-3B82F6?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" alt="Python">
+  <img src="https://img.shields.io/badge/Java-3B82F6?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d1117" alt="Java">
+  <img src="https://img.shields.io/badge/TypeScript-3B82F6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQL-3B82F6?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117" alt="SQL">
+  <img src="https://img.shields.io/badge/LaTeX-3B82F6?style=for-the-badge&logo=latex&logoColor=white&labelColor=0d1117" alt="LaTeX">
+</p>
 
-### **Frontend Development**
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next-050505?style=for-the-badge&logo=nextjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+<p align="center">
+  <sub>AI AND MACHINE LEARNING</sub><br>
+  <img src="https://img.shields.io/badge/PyTorch-7C3AED?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=0d1117" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/scikit--learn-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=0d1117" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Hugging_Face-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0d1117" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/LangChain-7C3AED?style=for-the-badge&logo=langchain&logoColor=white&labelColor=0d1117" alt="LangChain">
+</p>
 
-### **Data Engineering**
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Spark](https://img.shields.io/badge/Apache_Spark-F69839?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+<p align="center">
+  <sub>DATA</sub><br>
+  <img src="https://img.shields.io/badge/Kafka-0EA5E9?style=for-the-badge&logo=apachekafka&logoColor=white&labelColor=0d1117" alt="Kafka">
+  <img src="https://img.shields.io/badge/Spark-0EA5E9?style=for-the-badge&logo=apachespark&logoColor=white&labelColor=0d1117" alt="Spark">
+  <img src="https://img.shields.io/badge/Elasticsearch-0EA5E9?style=for-the-badge&logo=elasticsearch&logoColor=white&labelColor=0d1117" alt="Elasticsearch">
+  <img src="https://img.shields.io/badge/PostgreSQL-0EA5E9?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-0EA5E9?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Redis-0EA5E9?style=for-the-badge&logo=redis&logoColor=white&labelColor=0d1117" alt="Redis">
+  <img src="https://img.shields.io/badge/Neo4j-0EA5E9?style=for-the-badge&logo=neo4j&logoColor=white&labelColor=0d1117" alt="Neo4j">
+</p>
 
----
+<p align="center">
+  <sub>WEB</sub><br>
+  <img src="https://img.shields.io/badge/FastAPI-10B981?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0d1117" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-10B981?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117" alt="Node.js">
+  <img src="https://img.shields.io/badge/React-10B981?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-10B981?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0d1117" alt="Next.js">
+  <img src="https://img.shields.io/badge/Streamlit-10B981?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0d1117" alt="Streamlit">
+</p>
 
-## 🚀 **Featured Projects**
+<p align="center">
+  <sub>INFRASTRUCTURE</sub><br>
+  <img src="https://img.shields.io/badge/Docker-F59E0B?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-F59E0B?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=0d1117" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/AWS-F59E0B?style=for-the-badge&labelColor=0d1117" alt="AWS">
+  <img src="https://img.shields.io/badge/Git-F59E0B?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-F59E0B?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=0d1117" alt="Arch Linux">
+</p>
 
-### [**🔹 RAG Chatbot**](https://github.com/mahdjourOussama/Chatbot)
-- Built a scalable chatbot integrating **LLMs with Retrieval-Augmented Generation (RAG)**.  
-- Microservices with **FastAPI, PostgreSQL, Redis, Streamlit**.  
-- Deployed with **Docker & Kubernetes**.  
+<br>
 
-### [**🔹 Reddit-Crypto-Sentiment-Analysis**](https://github.com/mahdjourOussama/Reddit-Crypto-Sentiment-Analysis)
-- End-to-end **data pipeline** to analyze Reddit sentiment on crypto markets.  
-- Includes **data mining & NLP classification**.  
+<h2 align="center">Projects</h2>
 
-### [**🔹 Audio Summarization System**](https://github.com/mahdjourOussama/audio-sumerization)
-- Real-time **audio summarization** using **Whisper + BERT + Streamlit**.  
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/Chatbot">Chatbot</a></h3>
+      RAG chatbot split into microservices and deployed on Kubernetes.<br><br>
+      <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&labelColor=0d1117" alt="RAG">
+      <img src="https://img.shields.io/badge/FastAPI-10B981?style=flat-square&labelColor=0d1117" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Kubernetes-F59E0B?style=flat-square&labelColor=0d1117" alt="Kubernetes">
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/hackathon-nixialog">hackathon-nixialog</a></h3>
+      Unsupervised detection of fraudulent baskets in bank transactions.<br><br>
+      <img src="https://img.shields.io/badge/Anomaly_detection-7C3AED?style=flat-square&labelColor=0d1117" alt="Anomaly detection">
+      <img src="https://img.shields.io/badge/Unsupervised-3B82F6?style=flat-square&labelColor=0d1117" alt="Unsupervised">
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/intrusion-detection">intrusion-detection</a></h3>
+      DoS and DDoS detection with AutoEncoders and boosted ensembles. My engineering thesis.<br><br>
+      <img src="https://img.shields.io/badge/AutoEncoder-7C3AED?style=flat-square&labelColor=0d1117" alt="AutoEncoder">
+      <img src="https://img.shields.io/badge/XGBoost-3B82F6?style=flat-square&labelColor=0d1117" alt="XGBoost">
+      <img src="https://img.shields.io/badge/LightGBM-3B82F6?style=flat-square&labelColor=0d1117" alt="LightGBM">
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/audio-sumerization">audio-sumerization</a></h3>
+      Speech summarization with transformers. My master's thesis.<br><br>
+      <img src="https://img.shields.io/badge/Whisper-7C3AED?style=flat-square&labelColor=0d1117" alt="Whisper">
+      <img src="https://img.shields.io/badge/BERT-7C3AED?style=flat-square&labelColor=0d1117" alt="BERT">
+      <img src="https://img.shields.io/badge/Streamlit-10B981?style=flat-square&labelColor=0d1117" alt="Streamlit">
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/Reddit-Crypto-Sentiment-Analysis">Reddit-Crypto-Sentiment-Analysis</a></h3>
+      Reddit data pipeline from collection to sentiment classification.<br><br>
+      <img src="https://img.shields.io/badge/NLP-7C3AED?style=flat-square&labelColor=0d1117" alt="NLP">
+      <img src="https://img.shields.io/badge/Data_pipeline-0EA5E9?style=flat-square&labelColor=0d1117" alt="Data pipeline">
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/oussama-mahdjour/SOA-RESTAPI">SOA-RESTAPI</a></h3>
+      Loan evaluation as coordinated services behind a REST orchestrator.<br><br>
+      <img src="https://img.shields.io/badge/SOA-10B981?style=flat-square&labelColor=0d1117" alt="SOA">
+      <img src="https://img.shields.io/badge/REST-10B981?style=flat-square&labelColor=0d1117" alt="REST">
+      <img src="https://img.shields.io/badge/Python-3B82F6?style=flat-square&labelColor=0d1117" alt="Python">
+    </td>
+  </tr>
+</table>
 
-### [**🔹 Intrusion Detection (DoS/DDoS)**](https://github.com/mahdjourOussama/intrusion-detection)
-- Intrusion detection system using **AutoEncoders** for anomaly detection.  
-- Improved classification with **ensemble ML models** (XGBoost, AdaBoost, LightGBM, Random Forest).  
+<br>
 
----
+<h2 align="center">Credentials</h2>
 
-## <b>📬 Let's Connect!</b>
+<p align="center">
+  <img src="https://img.shields.io/badge/PhD_in_AI-INSA_Strasbourg-7C3AED?style=for-the-badge&labelColor=0d1117" alt="PhD in AI, INSA Strasbourg">
+  <img src="https://img.shields.io/badge/MSc_Computer_Science-Universit%C3%A9_Paris--Saclay-0EA5E9?style=for-the-badge&labelColor=0d1117" alt="MSc in Computer Science, Université Paris-Saclay">
+  <img src="https://img.shields.io/badge/MSc_Information_Systems-ENP_Oran-10B981?style=for-the-badge&labelColor=0d1117" alt="MSc in Information Systems, ENP Oran">
+  <img src="https://img.shields.io/badge/State_Engineer-ENP_Oran-F59E0B?style=for-the-badge&labelColor=0d1117" alt="State engineering degree, ENP Oran">
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-OussamaMahdjour-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oussamamahdjour)
-[![GitHub](https://img.shields.io/badge/GitHub-mahdjourOussama-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahdjourOussama)
-[![Email](https://img.shields.io/badge/Gmail-mahdjourOussama-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.mahdjour.oussama@gmail.com)
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Coursera-Deep_Learning_Specialization-0056D2?style=flat-square&logo=coursera&logoColor=white&labelColor=0d1117" alt="Coursera Deep Learning Specialization">
+  <img src="https://img.shields.io/badge/Coursera-Machine_Learning_Specialization-0056D2?style=flat-square&logo=coursera&logoColor=white&labelColor=0d1117" alt="Coursera Machine Learning Specialization">
+</p>
 
-🌟 **Thanks for visiting my profile!** 🚀
+<p align="center">
+  <sub>PREVIOUSLY AT</sub><br>
+  <img src="https://img.shields.io/badge/AI_Research_Intern-EDF_R%26D-7C3AED?style=flat-square&labelColor=0d1117" alt="AI research intern at EDF R&D">
+  <img src="https://img.shields.io/badge/Software_%26_AI_Engineer-OwlStack-10B981?style=flat-square&labelColor=0d1117" alt="Software and AI engineer at OwlStack">
+  <img src="https://img.shields.io/badge/Software_Engineer-3M_Zone-10B981?style=flat-square&labelColor=0d1117" alt="Software engineer at 3M Zone">
+  <img src="https://img.shields.io/badge/Data_Science_Intern-Ericsson-7C3AED?style=flat-square&labelColor=0d1117" alt="Data science intern at Ericsson">
+</p>
+
+<p align="center">
+  <sub>Arabic (native) · English (C1) · French (B2)</sub>
+</p>
